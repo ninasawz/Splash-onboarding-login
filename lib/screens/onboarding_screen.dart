@@ -12,9 +12,9 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   int index = 0;
 
   final List<Map<String, String>> pages = [
-    {"title": "Lorem ipsum is simply dummy", "desc": "Onboarding text 1"},
-    {"title": "Lorem ipsum is simply dummy", "desc": "Onboarding text 2"},
-    {"title": "Lorem ipsum is simply dummy", "desc": "Onboarding text 3"},
+    {"title": "Blank Title", "desc": "Onboarding text 1"},
+    {"title": "Blank Title", "desc": "Onboarding text 2"},
+    {"title": "Blank Title", "desc": "Onboarding text 3"},
   ];
 
   @override
