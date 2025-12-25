@@ -1,0 +1,15 @@
+name: assignment1_ui
+description: Assignment 1 - Splash, Onboarding, Login Screens
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
